@@ -1,2 +1,77 @@
-# SCT_SD_4
-The Product Information Extractor is a Python-based application developed as part of Task 04 during my internship at SkillCraft Technology. The objective of this project is to automate the extraction of product information from an e-commerce website and store the collected data in a structured format for further analysis.
+# 🛒 Product Information Extractor
+
+## SkillCraft Technology Internship – Task 04
+
+### 📌 Project Description
+
+This project extracts product information from an online e-commerce website and stores the collected data in structured CSV and Excel files.
+
+The application also provides an interactive dashboard for visualizing extracted product data using graphs and summary statistics.
+
+---
+
+## ✨ Features
+
+- Product Information Extraction
+- Product Name Collection
+- Price Extraction
+- Rating Extraction
+- Timestamp Recording
+- Search Products
+- Favorite Products
+- Product Statistics
+- Rating Distribution Graph
+- Price Distribution Chart
+- Price Trend Graph
+- Rating Percentage Pie Chart
+- Export to CSV
+- Export to Excel
+- Interactive Dashboard
+- Responsive GUI
+- Dark Theme Interface
+
+---
+
+## 📊 Dashboard Includes
+
+- Total Products Listed
+- Average Rating
+- Searches Made
+- Active Buffer
+- Favorite Products
+- Rating Distribution
+- Price Trend Analysis
+- Price Distribution
+- Rating Percentage
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- CustomTkinter
+- Pandas
+- Matplotlib
+- CSV
+- OpenPyXL
+- Requests
+- BeautifulSoup
+
+---
+
+## 🎯 Learning Outcomes
+
+- Web Scraping
+- GUI Development
+- Data Processing
+- File Handling
+- Data Visualization
+- Python Programming
+
+---
+
+## 👨‍💻 Developed By
+
+Rashmi
+
+SkillCraft Technology Internship
